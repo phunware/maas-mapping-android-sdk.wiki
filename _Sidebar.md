@@ -4,7 +4,6 @@
 - [Routing From Your Current Location](https://github.com/phunware/maas-mapping-android-sdk/wiki/Routing-From-Your-Current-Location)
 
 ## Annotations
-- [Showing Building Annotations](https://github.com/phunware/maas-mapping-android-sdk/wiki/Showing-Building-Annotations)
 - [Implementing Custom Annotations](https://github.com/phunware/maas-mapping-android-sdk/wiki/Implementing-Custom-Annotations)
 
 ## Other
