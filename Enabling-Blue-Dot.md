@@ -1,7 +1,7 @@
 If you would like to display the user's current location on the map with a pulsating blue dot, follow these steps:
 
 *. Instantiate one of the location managers that implements to the interface `PwLocationProvider`.
-    >There are several different location managers provided with the SDK, each with a custom initializer that matches its configuration requirements.
+    > There are several different location managers provided with the SDK, each with a custom initializer that matches its configuration requirements.
 
     ```java
 String venueGuid = ...;
