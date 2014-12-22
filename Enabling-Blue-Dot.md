@@ -15,7 +15,7 @@ final PwMseLocationProvider locationProvider = PwLocationProviderFactory.getPwMs
 
 2. Register the location provider with your `PwBuildingMapManager`. Upon doing so, the map view will be the delegate of the location provider.
 
-```java
+    ```java
 mPwBuildingMapManager.requestLocationUpdates(
     applicationContext, 
     locationProvider
@@ -24,7 +24,7 @@ mPwBuildingMapManager.requestLocationUpdates(
 
 3. And you have the option of receiving updates. By registering a `PwLocationListener`with your `PwBuildingMapManager`.
 
-```java
+    ```java
 mPwBuildingMapManager.setPwLocationListener(new PwLocationListener() {
     @Override
     public void onLocationUpdateFailed(PwLocationUpdateResult pwLocationUpdateResult) {
