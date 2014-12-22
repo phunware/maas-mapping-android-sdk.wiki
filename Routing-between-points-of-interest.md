@@ -6,7 +6,11 @@ long startPOIId = ...;
 long endPOIId = ...;
 boolean isAccessible = ...; // true for Accessible route, false for any route.
 
-mPwBuildingMapManager.createRoute(applicationContext, startPOIId, endPOIId, isAccessible);
+mPwBuildingMapManager.createRoute(
+    applicationContext, 
+    startPOIId, 
+    endPOIId, 
+    isAccessible);
 ```
 
 2. After you have finished with routing, you can remove it from the map by calling `clearRoutes` on `PwBuildingMapManager` object:
