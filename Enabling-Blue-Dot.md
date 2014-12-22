@@ -3,7 +3,7 @@ If you would like to display the user's current location on the map with a pulsa
 1. Instantiate one of the location managers that implements to the interface `PwLocationProvider`.
     > There are several different location managers provided with the SDK, each with a custom initializer that matches its configuration requirements.
 
-```java
+    ```java
 String venueGuid = ...;
 
 final PwMseLocationProvider locationProvider = PwLocationProviderFactory.getPwMseLocationProvider(
