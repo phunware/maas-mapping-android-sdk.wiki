@@ -1,6 +1,6 @@
 If you would like to display the user's current location on the map with a pulsating blue dot, follow these steps:
 
-*. Instantiate one of the location managers that implements to the interface `PwLocationProvider`.
+1. Instantiate one of the location managers that implements to the interface `PwLocationProvider`.
     > There are several different location managers provided with the SDK, each with a custom initializer that matches its configuration requirements.
 
 ```java
@@ -13,18 +13,18 @@ final PwMseLocationProvider locationProvider = PwLocationProviderFactory.getPwMs
 );
 ```
 
-*. Register the location provider with your `PwBuildingMapManager`. Upon doing so, the map view will be the delegate of the location provider.
+2. Register the location provider with your `PwBuildingMapManager`. Upon doing so, the map view will be the delegate of the location provider.
 
-    ```java
+```java
 mPwBuildingMapManager.requestLocationUpdates(
     applicationContext, 
     locationProvider
 );
-    ```
+```
 
-*. And you have the option of receiving updates. By registering a `PwLocationListener`with your `PwBuildingMapManager`.
+3. And you have the option of receiving updates. By registering a `PwLocationListener`with your `PwBuildingMapManager`.
 
-    ```java
+```java
 mPwBuildingMapManager.setPwLocationListener(new PwLocationListener() {
     @Override
     public void onLocationUpdateFailed(PwLocationUpdateResult pwLocationUpdateResult) {
@@ -51,4 +51,4 @@ mPwBuildingMapManager.setPwLocationListener(new PwLocationListener() {
 
     }
 });
-    ```
+```
