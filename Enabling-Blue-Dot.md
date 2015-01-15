@@ -22,7 +22,7 @@ mPwBuildingMapManager.requestLocationUpdates(
 );
 ```
 
-3. And you have the option of receiving updates. By registering a `PwLocationListener`with your `PwBuildingMapManager`.
+3. (OPTIONAL) Receive updates by registering a `PwLocationListener` with your `PwBuildingMapManager`.
 
     ```java
 mPwBuildingMapManager.setPwLocationListener(new PwLocationListener() {
