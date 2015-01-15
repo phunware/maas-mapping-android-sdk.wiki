@@ -1,9 +1,8 @@
 You can add custom markers to `PwMap` that can be configured to your specifications and displayed alongside building markers by using the steps below.
 
-Create a `PwMarkerOptions` object, provide necessary values. Then, add the custom marker options object to PwMap.
+Create a `PwMarkerOptions` object and provide the necessary values. Then, add the custom marker options object to PwMap.
 
-In your `PwMappingFragment` implementation, 
-
+In your `PwMappingFragment` implementation: 
 ```java
 final LatLng position = ...;
 final String title = ...;
@@ -17,7 +16,7 @@ final float minZoomLevel = ...;
 final long floorId = ...;
 final long pointId = ...;
 
-// Add Icon Marks
+// Add icon marks.
 final PwMarkerOptions markerOptions = new PwMarkerOptions()
     .position(position)
     .title(title)
@@ -31,6 +30,6 @@ final PwMarkerOptions markerOptions = new PwMarkerOptions()
     .pointId(pointId)
     ;
 
-// Creates PwMarker
+// Creates PwMarker.
 mPwMap.addMarker(markerOptions);
 ```
